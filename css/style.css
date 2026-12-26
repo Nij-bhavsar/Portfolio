@@ -782,6 +782,283 @@ section {
   color: var(--secondary-color);
 }
 
+/* ---------- Editorial projects page ---------- */
+.projects-page {
+  --projects-accent: #2563eb;
+  --projects-ink: #111827;
+  --projects-muted: #596273;
+  --projects-line: #d9dde4;
+  background: #f7f7f4;
+  color: var(--projects-ink);
+}
+
+.projects-page .logo a {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+}
+
+.projects-page .projects-section {
+  padding: clamp(8rem, 14vw, 11rem) 0 clamp(4rem, 8vw, 7rem);
+}
+
+.projects-page .projects-intro {
+  max-width: 760px;
+  margin: 0 0 clamp(3.5rem, 7vw, 6rem);
+}
+
+.projects-page .projects-kicker,
+.projects-page .project-group-heading > span {
+  color: var(--projects-accent);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.projects-page .projects-intro h1 {
+  margin: 0.5rem 0 1rem;
+  color: var(--projects-ink);
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 650;
+  letter-spacing: -0.075em;
+  line-height: 0.98;
+}
+
+.projects-page .projects-lede {
+  max-width: 40rem;
+  color: var(--projects-muted);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  line-height: 1.65;
+}
+
+.projects-page .project-group + .project-group {
+  margin-top: clamp(4rem, 9vw, 7rem);
+}
+
+.projects-page .project-group-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--projects-line);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.85rem;
+}
+
+.projects-page .project-group-heading h2 {
+  color: var(--projects-ink);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.projects-page .projects-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.projects-page .project-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  border: 1px solid var(--projects-line);
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: none;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.projects-page .project-card-hit {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.projects-page .project-card-hit:focus-visible {
+  outline: 3px solid var(--projects-accent);
+  outline-offset: 3px;
+}
+
+.projects-page .project-card:hover,
+.projects-page .project-card:focus-visible {
+  border-color: #8ba9ed;
+  box-shadow: 0 14px 32px rgba(17, 24, 39, 0.1);
+  transform: translateY(-3px);
+}
+
+.projects-page .project-card:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 3px;
+}
+
+.projects-page .project-img {
+  aspect-ratio: 2.2 / 1;
+  height: auto;
+  overflow: hidden;
+  border: 0;
+  border-bottom: 1px solid var(--projects-line);
+  background: #e9ebee;
+}
+
+.projects-page .project-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.projects-page .project-card:hover .project-img img,
+.projects-page .project-card:focus-visible .project-img img {
+  transform: scale(1.025);
+}
+
+.projects-page .project-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(1rem, 2vw, 1.4rem);
+}
+
+.projects-page .project-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.projects-page .project-card-heading h3 {
+  margin: 0;
+  color: var(--projects-ink);
+  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+}
+
+.projects-page .project-index {
+  flex: 0 0 auto;
+  color: #858c98;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.projects-page .project-subtitle {
+  display: block;
+  color: var(--projects-muted);
+  font-size: 0.82em;
+  font-weight: 450;
+  letter-spacing: 0;
+}
+
+.projects-page .project-content > p {
+  min-height: 3.2em;
+  margin: 0.7rem 0 1rem;
+  color: var(--projects-muted);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.projects-page .project-tech {
+  gap: 0.4rem;
+  margin: auto 0 1rem;
+}
+
+.projects-page .project-tech span {
+  border: 1px solid #e1e4e9;
+  border-radius: 999px;
+  background: #f5f6f7;
+  color: #3e4653;
+  font-family: var(--font-main);
+  font-size: 0.73rem;
+  padding: 0.28rem 0.58rem;
+}
+
+.projects-page .project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  border-top: 1px solid #eceef0;
+  padding-top: 0.85rem;
+}
+
+.projects-page .project-actions a {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--projects-accent);
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.projects-page .project-actions a:hover {
+  color: #1647ad;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.projects-page .project-actions a:focus-visible {
+  border-radius: 0.2rem;
+  outline: 2px solid var(--projects-accent);
+  outline-offset: 3px;
+}
+
+.projects-page .more-work .projects-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 790px;
+}
+
+@media (max-width: 900px) {
+  .projects-page .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .projects-page .projects-section {
+    padding-top: 7.25rem;
+  }
+
+  .projects-page .container {
+    padding-right: 1.15rem;
+    padding-left: 1.15rem;
+  }
+
+  .projects-page .projects-grid,
+  .projects-page .more-work .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .projects-page .project-group-heading > span {
+    font-size: 0.65rem;
+  }
+
+  .projects-page .project-content > p {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-page .project-card,
+  .projects-page .project-img img {
+    transition: none;
+  }
+}
+
 .project-detail {
   padding: 4rem 0 3rem;
 }

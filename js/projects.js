@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const card = this.closest('.project-card');
         const slug = card ? card.getAttribute('data-slug') : null;
         if (slug) {
-          window.location.href = `project-category/project-${slug}.html`;
+          window.location.href = `project-${slug}.html`;
         } else {
           const projectTitle = card.querySelector('.project-content h3').textContent;
           const projectDescription = card.querySelector('.project-content p').textContent;
@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const tag = e.target.tagName.toLowerCase();
       if (tag === 'a' || tag === 'button') return;
       const slug = this.getAttribute('data-slug');
-      if (slug) window.location.href = `project-category/project-${slug}.html`;
+      if (slug) window.location.href = `project-${slug}.html`;
     });
   });
   

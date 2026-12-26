@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Preloader
   window.addEventListener('load', function() {
     const preloader = document.querySelector('.preloader');
+    if (!preloader) return;
     preloader.style.opacity = '0';
     setTimeout(() => {
       preloader.style.display = 'none';
@@ -18,6 +19,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Header scroll effect
   const header = document.querySelector('.header');
   window.addEventListener('scroll', function() {
+    if (!header) return;
     if (window.scrollY > 50) {
       header.classList.add('scrolled');
     } else {
@@ -28,6 +30,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Back to top button
   const backToTopBtn = document.querySelector('.back-to-top');
   window.addEventListener('scroll', function() {
+    if (!backToTopBtn) return;
     if (window.scrollY > 300) {
       backToTopBtn.classList.add('active');
     } else {
@@ -35,7 +38,8 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
-  backToTopBtn.addEventListener('click', function() {
+  if (backToTopBtn) backToTopBtn.addEventListener('click', function(e) {
+    e.preventDefault();
     window.scrollTo({
       top: 0,
       behavior: 'smooth'

@@ -1,355 +1,227 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nij D. Bhavsar is an AI Full Stack Developer Trainee building web applications with React, ASP.NET, and SQL Server." />
+  <meta name="theme-color" content="#F6F8FF" />
   <title>Nij Bhavsar | Portfolio</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/responsive.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/home.css" />
 </head>
-
 <body>
-  <!-- Preloader -->
-  <div class="preloader">
-    <div class="loader"></div>
-  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Header -->
-  <header class="header" id="header">
-    <div class="container">
-      <div class="logo">
-        <h1><a href="#"><span>NB</span></a></h1>
-      </div>
-      <div class="hamburger">
-        <div class="line"></div>
-        <div class="line"></div>
-        <div class="line"></div>
-      </div>
-      <nav class="navbar">
-        <ul>
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <a
-            href="assets/Nij_Bhavsar_resume.pdf"
-            class="resume-btn"
-            download="assets/Nij_Bhavsar_resume.pdf"
-            >
-            Download Resume
-          </a>
-        </ul>
+  <header class="site-header">
+    <div class="page-width header-inner">
+      <a class="brand" href="index.html" aria-label="Nij Bhavsar home">
+        <img class="brand-mark" src="assets/favicon.svg" alt="" aria-hidden="true" />
+        <span>Nij Bhavsar</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="src/projects.html">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-secondary nav-resume" href="assets/Nij_Bhavsar_resume.pdf" download="Nij_Bhavsar_resume.pdf">Resume</a>
       </nav>
     </div>
   </header>
 
-  <!-- Home Section -->
-  <section id="home" class="hero-section">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-text">
-          <p class="intro">Hello, my name is</p>
-          <h1 class="name">Nij D. Bhavsar</h1>
-          <h2 class="tagline">I build things for the web.</h2>
-          <p class="description">
-            I'm a Computer Science Engineer, specializing in full-stack development and also in frontend Development. I'm
-            passionate about creating intuitive and efficient digital experiences.
-          </p>
-          <div class="cta-buttons">
-            <a href="projects.html" class="primary-btn">View Projects</a>
-            <a href="#contact" class="secondary-btn">Contact Me</a>
+  <main id="main">
+    <section class="hero page-width" id="home" aria-labelledby="hero-title">
+      <p class="eyebrow">Full Stack Developer Trainee <span aria-hidden="true">·</span> Cloudus Infotech, Surat</p>
+      <h1 id="hero-title">I turn ideas into thoughtful, reliable web products.</h1>
+      <p class="hero-summary">Computer Science and Engineering graduate focused on building practical, user-centered applications.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="src/projects.html">View projects</a>
+        <a class="button button-secondary" href="https://github.com/Nij-bhavsar" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="button button-secondary" href="https://www.linkedin.com/in/nij-bhavsar-cse" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+
+
+    <section class="home-section page-width" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Where I've worked</p><h2 id="experience-title">Experience</h2></div>
+      </div>
+      <div class="experience-list">
+        <article class="experience-row">
+          <div class="experience-date">Current</div>
+          <div class="experience-summary">
+            <h3>AI Full Stack Developer Trainee</h3>
+            <p>Cloudus Infotech <span aria-hidden="true">·</span> Surat</p>
           </div>
-        </div>
-        <div class="hero-image">
-          <div class="image-container">
-            <img src="assets/Nij.jpeg" alt="nij" />
-          </div>
-        </div>
-      </div>
-      <div class="scroll-down">
-        <a href="#about">
-          <div class="mouse">
-            <span></span>
-          </div>
-          <div class="arrow">
-            <span></span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>About Me</h2>
-        <span class="line"></span>
-      </div>
-      <div class="about-content">
-        <div class="about-image">
-          <img src="https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&w=600"
-            alt="About nij" />
-        </div>
-        <div class="about-text">
-          <h3>A Computer Engineer with a passion for building innovative solutions</h3>
-          <p>
-            I'm recently graduate in my Bachelor's degree in Computer Science Engineering at Sitarambhai Naranji Patel
-            Institute of Technology, GTU University. My journey in technology began with a
-            curiosity about how things work, which evolved into a passion for creating meaningful digital experiences.
-          </p>
-          <p>
-            During my academic journey, I've gained experience in various programming languages and technologies. I've
-            collaborated on team projects, participated in hackathons, and contributed to open-source initiatives.
-          </p>
-          <div class="education">
-            <h4>Education</h4>
-            <div class="education-item">
-              <h5>Bachelor of Engineering in Computer Science</h5>
-              <p>SNPIT,Bardoli | GTU | 2022 - 2026</p>
-              <p>CGPA: 8.72/10</p>
-            </div>
-            <div class="education-item">
-              <h5>Secondary and Higher Secondary Education</h5>
-              <p>MG School, Pratapnagar | 2018 - 2022</p>
-              <p>Avg. Percentage: 84%</p>
-            </div>
-            <div class="education-item">
-              <h5>Primary Education</h5>
-              <p>Global International School, Rankuva | 2009 - 2018</p>
-              <p>Avg. Percentage: 94%</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience" class="experience-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>Professional Experience</h2>
-        <span class="line"></span>
-      </div>
-      <div class="experience-grid">
-        <div class="experience-item">
-          <h3>Internship — Skyttus Pvt. Ltd., Valsad</h3>
-          <p class="duration">Duration: 4 months(1 January - 1 May 2026)</p>
-          <p>
-            During this internship i have learned many things in full stack development. I made a website named as "MessHub". It can make the Mess Management in digitelize way. It has 3 dashboards. Admin, staff and for student. It has all features that are required for a Mess. Also i have integrated razorpay for fees payment by student in mess.
-          </p>
-          <ul>
-            <li>Frontend: React Js</li>
-            <li>Backend: Aspdotnet Web API</li>
-            <li>Database: SQL Server</li></li>
-          </ul>
-        </div>
-
-        <div class="experience-item">
-          <h3>Internship — Yanolja Cloud Solutions, Surat</h3>
-          <p class="duration">Duration: 2 weeks(1 July - 15 July 2025)</p>
-          <p>
-           During this internship, i have worked in full stack development Department. also we have make a Group-project named as "Tracelly- Lost and Found". This is website in which it use for travelling. If we lost our items in hotels so this website is very useful for to find our lost items or report items.
-          </p>
-          <ul>
-            <li>Frontend: React Js.</li>
-            <li>Backend: Express Js.</li>
-            <li>Database: Mongodb.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interest / Job Focus Section -->
-  <section id="interest" class="skills-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>Areas of Interest</h2>
-        <span class="line"></span>
-      </div>
-
-      <p class="interest-intro">
-        I am actively looking for roles where I can build user-friendly interfaces, contribute to full-stack products, and grow as a Python or web developer.
-      </p>
-
-      <div class="interest-grid">
-        <article class="interest-card">
-          <i class="fas fa-laptop-code"></i>
-          <h3>Frontend Developer</h3>
-          <p>Creating responsive, clean, and interactive user interfaces for modern web experiences.</p>
+          <button class="button button-secondary experience-trigger" type="button" data-dialog="experience-cloudus">View details</button>
         </article>
-
-        <article class="interest-card">
-          <i class="fas fa-server"></i>
-          <h3>Full Stack Developer</h3>
-          <p>Working across frontend and backend systems to build complete and practical applications.</p>
+        <article class="experience-row">
+          <div class="experience-date">Jan – May 2026</div>
+          <div class="experience-summary">
+            <h3>Full Stack Developer Intern</h3>
+            <p>Skyttus Pvt. Ltd. <span aria-hidden="true">·</span> Valsad</p>
+          </div>
+          <button class="button button-secondary experience-trigger" type="button" data-dialog="experience-skyttus">View details</button>
         </article>
-
-        <article class="interest-card">
-          <i class="fab fa-python"></i>
-          <h3>Python Developer</h3>
-          <p>Exploring Python-based solutions and backend logic for efficient, scalable development.</p>
+        <article class="experience-row">
+          <div class="experience-date">Jul 2025 <span>· 2 weeks</span></div>
+          <div class="experience-summary">
+            <h3>Intern</h3>
+            <p>Yanolja Cloud Solutions <span aria-hidden="true">·</span> Surat</p>
+          </div>
+          <button class="button button-secondary experience-trigger" type="button" data-dialog="experience-yanolja">View details</button>
         </article>
       </div>
+    </section>
 
-      <div class="interest-note">
-        <h3>What I am looking for</h3>
-        <p>Opportunities to contribute in real projects, improve my technical skills, and work with teams that value strong design, clean code, and learning.</p>
+    <section class="home-section page-width" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">What I work with</p><h2 id="skills-title">Skills</h2></div>
       </div>
-    </div>
-  </section>
+      <div class="skills-grid">
+        <article class="skill-group"><h3>Frontend</h3><ul class="tag-list"><li>React</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+        <article class="skill-group"><h3>Backend</h3><ul class="tag-list"><li>ASP.NET Web API</li><li>Node.js</li><li>Express</li><li>Python</li><li>Java</li><li>.NET</li></ul></article>
+        <article class="skill-group"><h3>Database</h3><ul class="tag-list"><li>SQL</li><li>SQL Server</li><li>MongoDB</li></ul></article>
+      </div>
+    </section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="skills-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>My Skills</h2>
-        <span class="line"></span>
+    <section class="home-section page-width about-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">A little about me</p><h2 id="about-title">About</h2></div>
       </div>
-      <div class="skills-container">
-        <div class="skills-category">
-          <h3>Frontend</h3>
-          <div class="skills-grid">
-            <div class="skill-item">
-              <i class="fab fa-react"></i>
-              <h4>React JS</h4>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-html5"></i>
-              <h4>HTML</h4>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-css3-alt"></i>
-              <h4>CSS</h4>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-js"></i>
-              <h4>JavaScript</h4>
-            </div>
+      <div class="about-layout">
+        <div class="about-copy">
+          <p>I'm a Computer Science and Engineering graduate who enjoys turning ideas into practical, user-focused web applications. My work spans frontend interfaces, backend development, databases, and the process of bringing a complete product together.</p>
+          <p>I've built and contributed to projects involving role-based dashboards, record and workflow management, item reporting, attendance, payments, and business operations. I value clean structure, thoughtful usability, responsive layouts, and reliable functionality.</p>
+          <p>I'm currently an AI Full Stack Developer Trainee at Cloudus Infotech in Surat, where I'm continuing to strengthen my skills and learn how to approach real-world development challenges. I am comfortable working across React, ASP.NET Web API, SQL Server, and related web technologies, and I'm always looking for opportunities to improve, collaborate, and build meaningful solutions.</p>
+        </div>
+        <article class="education-card">
+          <p class="eyebrow">Education</p>
+          <div class="education-item">
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p>S. N. Patel Institute of Technology, Bardoli <span aria-hidden="true">·</span> 2022–2026</p>
+            <p class="education-score">CGPA <strong>8.72 / 10</strong></p>
+          </div>
+          <div class="education-item">
+            <h3>12th Science(GSHEB)</h3>
+            <p>MG School <span aria-hidden="true">·</span> 2020–2022</p>
+            <p class="education-score">Percentage <strong>73%</strong></p>
+          </div>
+          <div class="education-item">
+            <h3>10th(GSEB)</h3>
+            <p>MG School <span aria-hidden="true">·</span> 2018–2020</p>
+            <p class="education-score">Percentage <strong>84%</strong></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section page-width" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Get in touch</h2>
+          <p>For opportunities and project conversations, reach me by email or connect on GitHub and LinkedIn.</p>
+          <div class="contact-email-row">
+            <a class="contact-email" href="mailto:nijbhavsar4433@gmail.com">nijbhavsar4433@gmail.com</a>
+            <button class="button button-secondary copy-email" type="button" data-email="nijbhavsar4433@gmail.com">Copy email</button>
+          </div>
+          <p class="copy-status" aria-live="polite"></p>
+          <div class="contact-links">
+            <a href="https://github.com/Nij-bhavsar" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/nij-bhavsar-cse" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://www.instagram.com/the_nb.23?igsh=MWE4ZnpoY3M1bGUyeA==" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+            <a href="https://www.facebook.com/share/1EN29v6Yu9/" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-
-        <div class="skills-category">
-          <h3>Backend</h3>
-          <div class="skills-grid">
-            <div class="skill-item">
-              <i class="fab fa-node-js"></i>
-              <h4>Node.js</h4>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-python"></i>
-              <h4>Python</h4>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-java"></i>
-              <h4>Java</h4>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-microsoft"></i>
-              <h4>.NET</h4>
-            </div>
-          </div>
-        </div>
-
-        <div class="skills-category">
-          <h3>Database</h3>
-          <div class="skills-grid">
-            <div class="skill-item">
-              <i class="fas fa-database"></i>
-              <h4>SQL</h4>
-            </div>
-            <div class="skill-item">
-              <i class="fas fa-database"></i>
-              <h4>SQL Server</h4>
-            </div>
-          </div>
-        </div>
+        <form class="contact-form" id="contactForm">
+          <p class="form-heading">Send a message</p>
+          <p class="form-note">This opens your email app with your message ready to send.</p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <button class="button button-primary" type="submit">Open email app</button>
+        </form>
       </div>
-    </div>
-    </div>
-    </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>Contact Me</h2>
-        <span class="line"></span>
-      </div>
-      <div class="contact-content">
-        <div class="contact-info">
-          <h3>Get In Touch</h3>
-          <p>Feel free to reach out to me for any opportunities, collaborations, or just to say hello!</p>
-          <div class="contact-details">
-            <div class="contact-item">
-              <i class="fas fa-envelope"></i>
-              <p>nijbhavsar4433@gmail.com</p>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-phone"></i>
-              <p>+91 9313234412</p>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-map-marker-alt"></i>
-              <p>Navsari, Gujarat, India</p>
-            </div>
-          </div>
-          <div class="social-links">
-            <a href="https://github.com/dashboard" target="https://github.com/dashboard"><i class="fab fa-github"></i></a>
-            <a href="http://www.linkedin.com/in/nij-bhavsar-cse" target="http://www.linkedin.com/in/nij-bhavsar-cse"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://www.instagram.com/the_nb.23?igsh=MWE4ZnpoY3M1bGUyeA==" target="https://www.instagram.com/the_nb.23?igsh=MWE4ZnpoY3M1bGUyeA=="><i class="fab fa-instagram"></i></a>
-            <a href="https://www.facebook.com/share/1EN29v6Yu9/" target="https://www.facebook.com/share/1EN29v6Yu9/"><i class="fab fa-facebook"></i></a>
-          </div>
-        </div>
-        <div class="contact-form">
-          <form id="contactForm">
-            <div class="form-group">
-              <input type="text" id="name" placeholder="Your Name" required />
-            </div>
-            <div class="form-group">
-              <input type="email" id="email" placeholder="Your Email" required />
-            </div>
-            <div class="form-group">
-              <input type="text" id="subject" placeholder="Subject" required />
-            </div>
-            <div class="form-group">
-              <textarea id="message" placeholder="Your Message" required></textarea>
-            </div>
-            <button type="submit" class="submit-btn">Send Message</button>
-          </form>
-        </div>
-      </div>
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" aria-hidden="true" /><span>Nij D. Bhavsar</span></a>
+      <p>© 2026 Nij Bhavsar. All rights reserved.</p>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <a href="#"><span></span>Nij D. Bhavsar<span></span></a>
-        </div>
-        <p>© 2026 Nij Bhavsar. All Rights Reserved.</p>
   </footer>
 
-  <!-- Back to Top Button -->
-  <div class="back-to-top">
-    <i class="fas fa-arrow-up"></i>
-  </div>
+  <button class="back-to-top" type="button" aria-label="Back to top" hidden>↑</button>
 
-  <!-- JavaScript -->
-  <script src="js/main.js"></script>
-  <script src="js/projects.js"></script>
-  <script src="js/navbar.js"></script>
+  <dialog class="experience-dialog" id="experience-cloudus" aria-labelledby="cloudus-dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" aria-label="Close details">×</button>
+      <p class="eyebrow">Current role <span aria-hidden="true">·</span> Surat</p>
+      <h2 id="cloudus-dialog-title">AI Full Stack Developer Trainee</h2>
+      <p>Cloudus Infotech</p>
+      <div class="dialog-description">
+        <p>Training in AI-assisted and full stack web development at Cloudus Infotech.</p>
+        <p>Learning to translate application requirements into practical frontend and backend features.</p>
+        <p>Working with modern web development practices, project structure, and maintainable code.</p>
+        <p>Strengthening skills in Html, Javascript, databases, debugging, and API integration.</p>
+        <p>Applying concepts through guided tasks and real-world development workflows.</p>
+        <p>Collaborating with team members and improving communication around technical work.</p>
+        <p>Using feedback and code reviews to refine implementation quality and problem-solving.</p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="experience-dialog" id="experience-skyttus" aria-labelledby="skyttus-dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" aria-label="Close details">×</button>
+      <p class="eyebrow">Jan – May 2026 <span aria-hidden="true">·</span> Valsad</p>
+      <h2 id="skyttus-dialog-title">Full Stack Developer Intern</h2>
+      <p>Skyttus Pvt. Ltd.</p>
+      <div class="dialog-description">
+        <p>Developed MessHub, a full stack mess management application for daily operations.</p>
+        <p>Built role-based experiences for administrators, staff members, and students.</p>
+        <p>Implemented dashboards and workflows for attendance, menus, requests, feedback, and leave records.</p>
+        <p>Worked on student and staff management features with structured, role-specific access.</p>
+        <p>Integrated fee payment functionality using Razorpay and related payment workflows.</p>
+        <p>Developed application screens with React and connected them to ASP.NET Web API services.</p>
+        <p>Used SQL Server for application data and supported CRUD operations across modules.</p>
+        <p>Tested features, identified issues, and improved flows based on project requirements.</p>
+      </div>
+      <ul class="tag-list" aria-label="Technology stack"><li>React</li><li>ASP.NET Web API</li><li>SQL Server</li></ul>
+    </div>
+  </dialog>
+  <dialog class="experience-dialog" id="experience-yanolja" aria-labelledby="yanolja-dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" aria-label="Close details">×</button>
+      <p class="eyebrow">Jul 2025 <span aria-hidden="true">·</span> 2 weeks <span aria-hidden="true">·</span> Surat</p>
+      <h2 id="yanolja-dialog-title">Intern</h2>
+      <p>Yanolja Cloud Solutions</p>
+      <div class="dialog-description">
+        <p>Completed a short internship focused on Tracelly, a lost and found web application.</p>
+        <p>Collaborated with a team to understand reporting and item-tracking workflows.</p>
+        <p>Worked on the user experience for reporting lost items and submitting found-item details.</p>
+        <p>Helped structure screens for guests, staff, and managers in the application.</p>
+        <p>Used React to develop interface components and support responsive application layouts.</p>
+        <p>Connected frontend flows with Express-based services and MongoDB data concepts.</p>
+        <p>Reviewed application behavior and discussed improvements with project team members.</p>
+        <p>Gained practical exposure to working within a group project and a short delivery timeline.</p>
+      </div>
+      <ul class="tag-list" aria-label="Technology stack"><li>React</li><li>Express</li><li>MongoDB</li></ul>
+    </div>
+  </dialog>
+
+  <script src="js/home.js"></script>
 </body>
-
 </html>
