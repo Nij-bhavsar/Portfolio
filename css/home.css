@@ -775,9 +775,9 @@ textarea:focus-visible {
   .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact-panel { grid-template-columns: minmax(0, 1fr); }
   .experience-row { grid-template-columns: minmax(0, 1fr) auto; }
-  .experience-list::before { left: 16px; }
-  .experience-row { grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding-left: 32px; }
-  .experience-row::before { left: 27px; }
+  .experience-list::before { display: none; }
+  .experience-row { grid-template-columns: minmax(0, 1fr) auto; gap: 16px; }
+  .experience-row::before { display: none; }
   .experience-date { grid-column: 1; }
   .experience-summary { grid-column: 1; }
   .experience-trigger { grid-column: 2; grid-row: 1 / span 2; }
@@ -799,6 +799,7 @@ textarea:focus-visible {
   .more-work-grid, .skills-grid { grid-template-columns: minmax(0, 1fr); }
   .more-card { min-height: 160px; }
   .experience-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .experience-row { padding: 24px; }
   .experience-date, .experience-summary, .experience-trigger { grid-column: 1; grid-row: auto; }
   .experience-trigger { justify-self: start; margin-top: 8px; }
   .about-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
