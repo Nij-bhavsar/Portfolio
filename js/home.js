@@ -1,5 +1,40 @@
 document.addEventListener('DOMContentLoaded', () => {
+  const root = document.documentElement;
+  const savedTheme = (() => {
+    try { return localStorage.getItem('portfolio-theme'); } catch (_) { return null; }
+  })();
+  const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  const initialTheme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : preferredTheme;
+
+  const applyTheme = (theme) => {
+    root.dataset.theme = theme;
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) themeColor.content = theme === 'dark' ? '#151014' : '#FBF7F2';
+    document.querySelectorAll('.brand-logo').forEach((logo) => {
+      logo.src = theme === 'dark' ? logo.dataset.darkSrc : logo.dataset.lightSrc;
+    });
+  };
+
+  applyTheme(initialTheme);
+
+  const headerInner = document.querySelector('.header-inner');
   const menuToggle = document.querySelector('.menu-toggle');
+  const themeToggle = document.createElement('button');
+  themeToggle.type = 'button';
+  themeToggle.className = 'theme-toggle';
+  themeToggle.setAttribute('aria-label', initialTheme === 'dark' ? 'Use light theme' : 'Use dark theme');
+  themeToggle.innerHTML = `<span class="theme-toggle-icon" aria-hidden="true">${initialTheme === 'dark' ? '☀' : '☾'}</span>`;
+
+  themeToggle.addEventListener('click', () => {
+    const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(nextTheme);
+    themeToggle.setAttribute('aria-label', nextTheme === 'dark' ? 'Use light theme' : 'Use dark theme');
+    themeToggle.querySelector('.theme-toggle-icon').textContent = nextTheme === 'dark' ? '☀' : '☾';
+    try { localStorage.setItem('portfolio-theme', nextTheme); } catch (_) {}
+  });
+
+  if (headerInner) headerInner.appendChild(themeToggle);
+
   const siteNav = document.querySelector('.site-nav');
 
   const closeMenu = ({ restoreFocus = false } = {}) => {
