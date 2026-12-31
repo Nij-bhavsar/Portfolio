@@ -22,14 +22,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const themeToggle = document.createElement('button');
   themeToggle.type = 'button';
   themeToggle.className = 'theme-toggle';
-  themeToggle.setAttribute('aria-label', initialTheme === 'dark' ? 'Use light theme' : 'Use dark theme');
-  themeToggle.innerHTML = `<span class="theme-toggle-icon" aria-hidden="true">${initialTheme === 'dark' ? '☀' : '☾'}</span>`;
+  themeToggle.setAttribute('role', 'switch');
+  themeToggle.setAttribute('aria-label', 'Dark appearance');
+  themeToggle.setAttribute('aria-checked', String(initialTheme === 'dark'));
+  themeToggle.dataset.tooltip = initialTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+  themeToggle.innerHTML = '<span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"></span></span>';
 
   themeToggle.addEventListener('click', () => {
     const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme);
-    themeToggle.setAttribute('aria-label', nextTheme === 'dark' ? 'Use light theme' : 'Use dark theme');
-    themeToggle.querySelector('.theme-toggle-icon').textContent = nextTheme === 'dark' ? '☀' : '☾';
+    themeToggle.setAttribute('aria-checked', String(nextTheme === 'dark'));
+    themeToggle.dataset.tooltip = nextTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
     try { localStorage.setItem('portfolio-theme', nextTheme); } catch (_) {}
   });
 
