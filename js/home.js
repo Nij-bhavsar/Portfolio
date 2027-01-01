@@ -96,6 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       dialogTrigger = trigger;
       dialog.showModal();
+      document.body.classList.add('dialog-open');
       dialog.querySelector('.dialog-close')?.focus();
     });
     if (trigger.matches('.experience-row[role="button"]')) {
@@ -131,6 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
     dialog.addEventListener('close', () => {
+      document.body.classList.remove('dialog-open');
       dialogTrigger?.focus();
       dialogTrigger = null;
     });
