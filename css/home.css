@@ -43,6 +43,12 @@
 
 * { box-sizing: border-box; }
 
+html.theme-changing *,
+html.theme-changing *::before,
+html.theme-changing *::after {
+  transition: background-color 260ms ease, color 260ms ease, border-color 260ms ease, box-shadow 260ms ease !important;
+}
+
 /* Keep the browser scrollbar consistent on the page and nested scroll areas. */
 * {
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
@@ -905,10 +911,23 @@ textarea:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html.theme-changing *,
+  html.theme-changing *::before,
+  html.theme-changing *::after { transition: none !important; }
   *, *::before, *::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+.dialog-inner > .dialog-close {
+  position: sticky;
+  top: 12px;
+  right: auto;
+  align-self: flex-end;
+  flex-shrink: 0;
+  margin-bottom: -56px;
+  z-index: 2;
 }

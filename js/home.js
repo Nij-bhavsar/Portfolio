@@ -28,11 +28,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   themeToggle.addEventListener('click', () => {
     const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.classList.add('theme-changing');
     applyTheme(nextTheme);
     themeToggle.setAttribute('aria-label', nextTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
     themeToggle.dataset.tooltip = nextTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
     themeToggle.querySelector('.theme-toggle-icon').textContent = nextTheme === 'dark' ? '☾' : '☀';
     try { localStorage.setItem('portfolio-theme', nextTheme); } catch (_) {}
+    window.setTimeout(() => root.classList.remove('theme-changing'), 320);
   });
 
   if (headerInner) headerInner.appendChild(themeToggle);

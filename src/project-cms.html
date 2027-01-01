@@ -11,6 +11,15 @@
   <meta property="og:image" content="https://nij-bhavsar.github.io/Portfolio/assets/CMS_admin.png" />
   <meta property="og:image:alt" content="Contract Management System admin dashboard" />
   <meta name="theme-color" content="#FBF7F2" />
+  <script>
+    (() => {
+      let savedTheme;
+      try { savedTheme = localStorage.getItem('portfolio-theme'); } catch (_) {}
+      document.documentElement.dataset.theme = savedTheme === 'dark' || savedTheme === 'light'
+        ? savedTheme
+        : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
   <title>Contract Management System | Nij D. Bhavsar</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
@@ -49,7 +58,7 @@
     <section class="detail-section" aria-labelledby="overview-title">
       <div class="detail-section-heading"><p class="eyebrow">Project overview</p><h2 id="overview-title">System overview</h2></div>
       <div class="detail-overview">
-        <article class="detail-panel"><h3>Purpose</h3><p>The system brings contract and user administration into a role-based application with separate Admin and Super-Admin access.</p></article>
+        <article class="detail-panel"><h3>Purpose</h3><p>The system brings contract and user administration into a role-based application with separate Admin and Super-Admin access.</p><div class="detail-role"><strong>My role</strong><p>Built the user module and the permissions API.</p></div></article>
         <article class="detail-panel"><h3>Key features</h3><ul><li>Admin and Super-Admin access using JWT authentication</li><li>REST APIs for contracts, users, and permissions</li><li>Feedback and payment modules</li></ul></article>
       </div>
     </section>
