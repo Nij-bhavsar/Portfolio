@@ -22,17 +22,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const themeToggle = document.createElement('button');
   themeToggle.type = 'button';
   themeToggle.className = 'theme-toggle';
-  themeToggle.setAttribute('role', 'switch');
-  themeToggle.setAttribute('aria-label', 'Dark appearance');
-  themeToggle.setAttribute('aria-checked', String(initialTheme === 'dark'));
+  themeToggle.setAttribute('aria-label', initialTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
   themeToggle.dataset.tooltip = initialTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
-  themeToggle.innerHTML = '<span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"></span></span>';
+  themeToggle.innerHTML = `<span class="theme-toggle-icon" aria-hidden="true">${initialTheme === 'dark' ? '☾' : '☀'}</span>`;
 
   themeToggle.addEventListener('click', () => {
     const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme);
-    themeToggle.setAttribute('aria-checked', String(nextTheme === 'dark'));
+    themeToggle.setAttribute('aria-label', nextTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
     themeToggle.dataset.tooltip = nextTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    themeToggle.querySelector('.theme-toggle-icon').textContent = nextTheme === 'dark' ? '☾' : '☀';
     try { localStorage.setItem('portfolio-theme', nextTheme); } catch (_) {}
   });
 
@@ -99,6 +98,13 @@ document.addEventListener('DOMContentLoaded', () => {
       dialog.showModal();
       dialog.querySelector('.dialog-close')?.focus();
     });
+    if (trigger.matches('.experience-row[role="button"]')) {
+      trigger.addEventListener('keydown', (event) => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        trigger.click();
+      });
+    }
   });
 
   document.querySelectorAll('.experience-dialog').forEach((dialog) => {

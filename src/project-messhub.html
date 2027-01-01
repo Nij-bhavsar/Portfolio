@@ -4,6 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="MessHub project details, technology stack, and interface screenshots." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MessHub | Nij Bhavsar" />
+  <meta property="og:description" content="A role-based mess management platform for students, staff, and administrators." />
+  <meta property="og:url" content="https://nij-bhavsar.github.io/Portfolio/src/project-messhub.html" />
+  <meta property="og:image" content="https://nij-bhavsar.github.io/Portfolio/assets/Admin%20page_MH.png" />
+  <meta property="og:image:alt" content="MessHub admin dashboard" />
   <meta name="theme-color" content="#FBF7F2" />
   <title>MessHub | Nij D. Bhavsar</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
@@ -35,7 +41,7 @@
         <p class="eyebrow">Internship project | Full-stack web application</p>
         <h1 id="detail-title">MessHub</h1>
         <p class="detail-lead">A mess management platform for coordinating student records, attendance, menus, payments, and leave requests.</p>
-        <ul class="tag-list detail-stack" aria-label="Technology stack"><li>React.js</li><li>ASP.NET Web API</li><li>SQL Server</li><li>Razorpay</li></ul>
+        <ul class="tag-list detail-stack" aria-label="Technology stack"><li>React.js</li><li>ASP.NET Core Web API</li><li>SQL Server</li><li>Razorpay</li></ul>
       </div>
       <button class="detail-hero-image gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="MessHub dashboard" data-description="Home screen for the MessHub application." aria-label="View MessHub dashboard screenshot details"><img src="../assets/Homepage_MH.png" alt="MessHub dashboard" fetchpriority="high" /></button>
     </section>
@@ -44,14 +50,37 @@
       <div class="detail-section-heading"><p class="eyebrow">Project overview</p><h2 id="problem-title">The problem</h2></div>
       <div class="detail-overview">
         <article class="detail-panel"><h3>Purpose</h3><p>MessHub brings day-to-day mess administration into one place for admins, staff, and students.</p><div class="detail-role"><strong>My role</strong><p>Full Stack Developer Intern at Skyttus Pvt. Ltd. Built MessHub with admin, staff, and student dashboards and integrated Razorpay fee payments.</p></div></article>
-        <article class="detail-panel"><h3>Key features</h3><ul><li>Admin tools for student, menu, payment, and leave records</li><li>Staff workflows for attendance support and item requests</li><li>Student access to attendance, menus, feedback, leave, and fee payments</li></ul></article>
+        <article class="detail-panel"><h3>Key features</h3><ul><li>Admin tools for student, menu, payment, and leave records</li><li>Staff workflows for attendance support and item requests</li><li>Student access to attendance, menus, feedback, leave, and fee payments</li><li>47 API endpoints supporting application workflows</li><li>JWT authentication for protected access</li><li>OpenAI-powered mess assistant</li><li>Expected-diner forecasting based on attendance history</li></ul></article>
       </div>
     </section>
 
     <section class="detail-section" aria-labelledby="gallery-title">
       <div class="detail-section-heading"><p class="eyebrow">Interface walkthrough</p><h2 id="gallery-title">Screenshots</h2></div>
       <p class="detail-gallery-intro">Select a screen to view it larger and read what it supports.</p>
-      <div class="detail-gallery">
+      <div class="role-gallery-group">
+        <h3>Admin</h3>
+        <div class="detail-gallery">
+          <figure class="gallery-item"><button class="gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="Admin dashboard" data-description="Admin dashboard for managing mess operations." aria-label="View Admin dashboard screenshot details"><img src="../assets/Admin page_MH.png" alt="MessHub admin dashboard screen" loading="lazy" /><span class="gallery-trigger-label">Admin dashboard <span class="gallery-view-label">View <span class="gallery-view-icon" aria-hidden="true">&#8599;</span></span></span></button></figure>
+          <figure class="gallery-item"><button class="gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="Menu management" data-description="Admin screen for creating or updating the mess menu." aria-label="View Menu management screenshot details"><img src="../assets/menu page_MH.png" alt="MessHub menu management screen" loading="lazy" /><span class="gallery-trigger-label">Menu management <span class="gallery-view-label">View <span class="gallery-view-icon" aria-hidden="true">&#8599;</span></span></span></button></figure>
+        </div>
+      </div>
+      <div class="role-gallery-group">
+        <h3>Staff</h3>
+        <div class="detail-gallery">
+          <figure class="gallery-item"><button class="gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="Staff dashboard" data-description="Staff dashboard for day-to-day coordination." aria-label="View Staff dashboard screenshot details"><img src="../assets/Staff_MH.png" alt="MessHub staff dashboard screen" loading="lazy" /><span class="gallery-trigger-label">Staff dashboard <span class="gallery-view-label">View <span class="gallery-view-icon" aria-hidden="true">&#8599;</span></span></span></button></figure>
+          <figure class="gallery-item"><button class="gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="Staff item requests" data-description="Staff form for requesting mess supplies." aria-label="View Staff item requests screenshot details"><img src="../assets/request_items_staff_MH.png" alt="MessHub staff item requests screen" loading="lazy" /><span class="gallery-trigger-label">Staff item requests <span class="gallery-view-label">View <span class="gallery-view-icon" aria-hidden="true">&#8599;</span></span></span></button></figure>
+        </div>
+      </div>
+      <div class="role-gallery-group">
+        <h3>Student</h3>
+        <div class="detail-gallery">
+          <figure class="gallery-item"><button class="gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="Student dashboard" data-description="Student dashboard with attendance, feedback, and fee payment access." aria-label="View Student dashboard screenshot details"><img src="../assets/student_MH.png" alt="MessHub student dashboard screen" loading="lazy" /><span class="gallery-trigger-label">Student dashboard <span class="gallery-view-label">View <span class="gallery-view-icon" aria-hidden="true">&#8599;</span></span></span></button></figure>
+          <figure class="gallery-item"><button class="gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="Student attendance" data-description="Student view of attendance records." aria-label="View Student attendance screenshot details"><img src="../assets/attendance_student_MH.png" alt="MessHub student attendance screen" loading="lazy" /><span class="gallery-trigger-label">Student attendance <span class="gallery-view-label">View <span class="gallery-view-icon" aria-hidden="true">&#8599;</span></span></span></button></figure>
+        </div>
+      </div>
+      <details class="gallery-more">
+        <summary class="button button-secondary">View all screens</summary>
+        <div class="detail-gallery">
         <figure class="gallery-item">
           <button class="gallery-trigger experience-trigger" type="button" data-dialog="screenshot-dialog" aria-haspopup="dialog" aria-controls="screenshot-dialog" data-title="MessHub dashboard" data-description="Home screen for the MessHub application." aria-label="View MessHub dashboard screenshot details">
             <img src="../assets/Homepage_MH.png" alt="MessHub dashboard" loading="lazy" />
@@ -178,7 +207,8 @@
             <span class="gallery-trigger-label">User management <span class="gallery-view-label">View <span class="gallery-view-icon" aria-hidden="true">&#8599;</span></span></span>
           </button>
         </figure>
-      </div>
+        </div>
+      </details>
     </section>
 
     <section class="detail-section" aria-label="Next project">
@@ -208,3 +238,5 @@
   <script src="../js/home.js"></script>
 </body>
 </html>
+
+
